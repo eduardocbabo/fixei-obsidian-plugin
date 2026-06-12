@@ -1,0 +1,10 @@
+{
+  "id": "fixei-sync",
+  "name": "Fixei Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Sincroniza items entre Fixei.app e um vault Obsidian local.",
+  "author": "Eduardo Babo",
+  "authorUrl": "https://fixei.app",
+  "isDesktopOnly": false
+}
